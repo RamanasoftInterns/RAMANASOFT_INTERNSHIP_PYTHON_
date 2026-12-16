@@ -1,0 +1,101 @@
+DAY 2 — DATA TYPES, COMPARISONS, AND SEQUENCES
+
+Topic 1 — Data Types and type()
+
+1. Display the Python type of each value: 25, 25.0, the text "25",
+   and the Boolean value True.
+2. Create a complex number with real part 10 and imaginary part 5.
+   Display its type, its real part, and its imaginary part.
+3. Display the types of the Boolean value False and the text "False".
+4. Give a variable the number 10 and display its type. Give the same
+   variable the text "Ten" and display its type again.
+
+Topic 2 — Boolean Values and Comparison Operators
+
+5. Two students scored 75 and 60. Display whether the scores are equal.
+6. Two files are 8 MB and 5 MB. Display whether their sizes are different.
+7. Ravi is 20 and Anita is 22. Display whether Ravi is younger than Anita
+   and whether Anita is older than Ravi.
+8. A student scored 40 and the pass mark is 40. Display whether the
+   score is greater than or equal to the pass mark.
+9. A bag weighs 15 kg and the limit is 15 kg. Display whether the bag's
+   weight is less than or equal to the limit.
+
+Topic 3 — Order, Indexing, Slicing, and Length
+
+Use these names in order for questions 10–14:
+Raju, Ram, Krishna, Arun, John.
+
+10. Store the names in a list and display them in the given order.
+11. Display the third name using a positive index.
+12. Display the second-last name using a negative index.
+13. Use one slice to display the first three names, then another
+    slice to display the last two names.
+14. Display the total number of names. Then display the first name
+    using indexing and a one-item list containing it using slicing.
+    Show the type of both results.
+
+DAY 3 — STRINGS, LIST OPERATIONS, AND TUPLES
+
+Topic 1 — Strings: Indexing, Slicing, Concatenation, and replace()
+
+15. From the word "Python", display the first character, the last
+    character, and the number of characters.
+16. Take a slice of "Python" that gives "yth" and display it.
+17. Store "Raju" and "Kumar" separately. Join them with one space
+    and display the full name.
+18. Start with "Raju Kumer". Use replace() to correct the surname to
+    "Kumar". Save the result separately and display both strings.
+19. In the text "red red blue", replace every "red" with
+    "green". Display the new text.
+
+Topic 2 — List CRUD: Create, Read, Update, and Delete
+
+Create and add
+20. Create a list containing Raju and Ram. Add Arun at the end
+    and display the list.
+21. Create a list containing Raju, Ram, and Arun. Insert Anita
+    immediately before Ram and display the list.
+22. Start with a list containing Raju and Ram. Add Anita and Arun
+    as separate items using one call to extend(). Display the list.
+
+Read
+23. Create a list containing Ram, Anita, Ram, and Arun. Find the
+    index of the first Ram and count how many times Ram appears.
+24. Store 70, 85, 90, and 75 in a list. Display the second mark,
+    a slice containing the first two marks, and the list's length.
+
+Update
+25. Create a list containing Raju, Ram, and Anita. Replace Ram
+    with Ramesh using its position. Display the list and its length.
+26. Put 80, 65, 90, and 75 in a list. Sort the marks from lowest
+    to highest and display the list.
+27. Create a list containing 80, 65, and 90 in that order. Reverse
+    its current order and display the list.
+
+Delete
+28. Create a list containing Ram, Anita, Ram, and Arun. Remove the
+    first Ram by value and display the remaining names.
+29. Create a list containing Raju, Ram, and Anita. Use pop() to
+    remove the item at index 1. Display the removed item and the list.
+30. Create a list containing Raju, Ram, and Anita. Use pop() with
+    no index. Display the removed item and the remaining list.
+31. Create a list containing Raju, Ram, Anita, and Arun. Use one
+    del statement with a slice to delete the first two names.
+    Display the remaining list.
+32. Create a list with three names. Empty it using clear(), then
+    display the list and its length.
+
+Topic 3 — Tuples: Creation, Reading, and Immutability
+
+33. Store 1920 and 1080 in a tuple. Display the type, the first
+    value, the last value, and the length.
+34. Create a tuple containing 80, 90, 80, and 75. Use a slice to
+    display the last two scores as a tuple.
+35. Use a tuple containing 80, 90, 80, and 75. Count how often
+    80 appears and find the index of its first occurrence.
+36. Create a tuple containing only the score 80. Display the
+    tuple and its type.
+37. Start with a tuple containing 70, 85, and 90. Create a new
+    tuple with the first score corrected to 75 and the other
+    scores in the same order. Display both tuples.

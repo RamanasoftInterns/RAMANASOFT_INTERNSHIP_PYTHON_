@@ -1,0 +1,72 @@
+PYTHON OOP —  PRACTICE TASK
+
+
+
+BASIC CLASS AND OBJECT
+
+
+1. Movie Details
+Create a Movie class with title, director, and release year. Create two movie objects and display their details.
+
+2. Laptop Information
+Create a Laptop class with brand, RAM, and storage. Add a method to display the specifications.
+
+3. Restaurant Menu Item
+Create a MenuItem class with item name and price. Create multiple items and display their details.
+
+4. Bookstore Inventory
+Create a BookItem class with title and quantity. Add a method to display the available stock.
+
+
+
+
+CONSTRUCTOR AND METHODS
+
+
+5. Electricity Bill
+Create an ElectricityBill class with customer name and units consumed. Use __init__() to initialize the values. Add a method to calculate the bill using a rate per unit.
+
+6. Travel Ticket
+Create a Ticket class with passenger name, destination, and fare. Add a method to display the ticket information.
+
+7. Exam Result
+Create an ExamResult class with student name and marks in three subjects. Add methods to calculate total marks and average marks.
+
+8. Shopping Cart Item
+Create a CartItem class with product name, unit price, and quantity. Add a method to calculate the total cost.
+
+
+
+
+ENCAPSULATION
+
+
+9. Digital Wallet
+Create a DigitalWallet class with a private balance. Add methods to add money, spend money, and display the balance. Reject invalid amounts and spending beyond the available balance.
+
+10. Student Attendance
+Create an Attendance class with a private number of attended classes. Add methods to mark attendance and display the attendance count. Do not allow the count to be reduced.
+
+11. Employee Leave Balance
+Create an EmployeeLeave class with a private leave balance. Add methods to request leave and display the remaining balance. Reject requests that exceed the available leave.
+
+
+INHERITANCE
+
+
+12. Appliance Types
+Create an Appliance parent class with brand and power rating. Create WashingMachine and Microwave child classes with their own additional attributes.
+
+13. Library Members
+Create a LibraryMember parent class with member name and membership ID. Create RegularMember and PremiumMember child classes with different borrowing limits.
+
+14. Course Types
+Create a Course parent class with course name and duration. Create OnlineCourse and ClassroomCourse child classes with their own additional details. Use super() to initialize common attributes.
+
+
+POLYMORPHISM AND ABSTRACTION
+
+
+
+15. Notification System
+Create EmailNotification, SMSNotification, and AppNotification classes. Each class should have a send() method that displays a different message. Call the method for each object in a loop.

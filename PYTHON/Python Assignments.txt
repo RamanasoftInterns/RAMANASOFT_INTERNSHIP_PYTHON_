@@ -1,0 +1,107 @@
+Python Assignments – File Handling & Exception Handling
+
+
+Part 1: File Handling 
+
+
+
+
+1. Create a file named college.txt and write your college name, department and year of study into it.
+
+2. Write a program to read a file and display its content in lowercase.
+
+3. Create a file containing 10 city names and display the names one by one.
+
+4. Write a program to count the number of lines in a given text file.
+
+5. Create a file containing five numbers and calculate their sum by reading the file.
+
+6. Write a program to read a file and display only the words that start with the letter 'A'.
+
+7. Create a file named shopping.txt and store five shopping items. Add three more items without deleting the existing content.
+
+8. Write a program to find the smallest number from numbers stored in a text file.
+
+9. Read a text file and count the number of uppercase and lowercase letters.
+
+10. Write a program to search for a student's name in a file and display its line number.
+
+11. Create two files containing different names. Combine their contents into a third file.
+
+12. Write a program to copy only even numbers from one file into another file.
+
+13. Read a file containing student names and marks. Display the names of students who scored more than 60.
+
+14. Write a program to replace a specific word in a file with a new word and save the updated content.
+
+15. Read a text file and display the words in alphabetical order.
+
+
+
+Part 2: Exception Handling 
+
+
+
+
+16. Write a program to accept two numbers and handle division by zero.
+
+17. Accept a user's age and handle invalid input using ValueError.
+
+18. Write a program to access the 10th element of a list containing only five elements. Handle the exception.
+
+19. Create a program that accepts a number and calculates its square. Handle invalid input.
+
+20. Write a program to access a dictionary key that does not exist and handle KeyError.
+
+21. Create a calculator that handles invalid numeric input and division by zero.
+
+22. Write a program to convert five user-entered values into integers. Handle invalid values without stopping the remaining conversions.
+
+23. Create a program that accepts a username and raises a ValueError if it contains numbers.
+
+24. Write a program using try, except, else, and finally to perform an arithmetic operation.
+
+25. Create a custom exception called InvalidAgeError. Raise it when the entered age is less than 18.
+
+26. Write a program that accepts a list of numbers and handles TypeError when an invalid data type is encountered.
+
+27. Create a custom exception called InsufficientBalanceError and use it in a simple money withdrawal program.
+
+
+
+
+Part 3: Combined Practical Tasks 
+
+
+
+28. Student Attendance Recorder
+
+Accept student names and attendance status (Present/Absent). Store the details in a file and display all attendance records.
+
+29. Daily Task Manager
+
+Allow users to enter their daily tasks and save them in a file. Provide an option to view all previously saved tasks.
+
+30. Number Analyzer
+
+Accept numbers from a user and save them in a file. Read the file and display the largest, smallest and average values. Handle invalid inputs.
+
+31. Simple Banking Application
+
+Store account holder details and balance in a file. Allow users to deposit and withdraw money. Handle invalid amounts and insufficient balance.
+
+32. Movie Collection Manager
+
+Store movie names and release years in a file. Allow users to add movies, view all movies and search for a particular movie.
+
+33. Exam Result Management
+
+Accept student names and marks for three subjects. Calculate total and average marks and save the results in a file. Handle invalid marks.
+
+34. Password Storage Application
+
+Accept usernames and passwords from users and store them in a file. Validate password length and handle invalid entries using exception handling.
+
+35. Simple Billing System
+
+Accept product names, quantities and prices. Calculate the final bill and save the bill details in a text file. Handle invalid quantities and prices.
