@@ -1,0 +1,93 @@
+16DEC2026 - INTRODUCTION TO NLP
+
+corpus --> " paragraph ---> which has multiple sentences . "
+documents ---> " splitted sentences are called a documents."
+
+NLTK ( beginner friendly ) / spacy ( advance which has more parameters )
+
+1) tokenization ---> Tokenization in Natural Language Processing (NLP) is the process of breaking raw text into smaller units—called tokens—so a computer can process and analyze it. Because machine learning models work with numbers rather than raw strings of text, tokens are mapped to IDs or numerical representations before modeling.
+
+paragraph to sentense --> sentence tokenization .
+sentense to words ----> word tokenization . 
+
+2) LEMMATIZATION ---> CONVERTING THE TOKENS IN TO ITS ROOT FORM . IT WILL CHECK WITH THE ENGLISH VOCABULARY AND IT WILL CONVERT . 
+
+3) STEMMING ---------> CONVERTING THE TOKENS IN TO ITS ROOT FORM  .  CHOPPING 							THE PREFIXES AND SUFFIXES .
+
+4) STOPWORDS ------> REMOVING THE UN WANTED OR HELPING WORDS FROM THE 								CORPUS .
+
+17DEC2026
+what actually LLM understands ?
+--> Embeddings ( representation of data in vectors )
+
+a vector is just a list (array) of numbers representing a point or direction in space ,
+while an embedding is a meaning full representation of data --most often it is stored as a vector .
+that captures semantic relationships and context .
+
+DATA_COLLECTION(1) ---> DATA_CLEANING (2) ----> VECTORS (3) ----> EMBEDDINGS (4)
+							1) tokenization				1) BOW
+							2) stop words				2) TF-IDF
+							3) stemming					3) word2vec
+							4) lemmatization			4) Avg word 2 vec
+							5) lowercase
+
+
+BOW --> frequency of occurring of the word ( bag of words ) --> countvectorizer
+
+bow -------> { count of frequency}
+binary BOW ---> { 1 and 0 }
+
+dataset : +ve = 1 , -ve = 0								  [  food   good not ] 
+this food is good	 ----> o/p (1)   --------> food good   ---> [  1          1         0 ]
+this food is not good  ---> o/p (0) -------> food not good ---> [ 1    1      1]
+
+words   frequency          
+food         2			
+good	2			  
+not 		1
+
+N grams ----> n number of combination
+word combination ---> unigrams 
+					    bigrams 
+					    trigrams
+
+in code implementation of N grams ---> (1,1) unigrams , 
+									(1,2) unigram and bigram ,
+									( 1,3) unigram , bigram and trigrams,
+									(2,3) bigram and trigram.
+
+Task :
+1) what is NLP ?
+2) What is NLU and NLG ?
+3) what are embeddings?
+4) what are vectors ?
+5) embeddings vs vectors ?
+6) why one hot encoding or label encoding is not suggestable for the conversion to vectors ?
+7) NER VS POS
+8) implement the BOW
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
