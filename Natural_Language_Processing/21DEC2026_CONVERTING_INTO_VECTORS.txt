@@ -68,6 +68,166 @@ Task :
 
 
 
+18DEC2026
+TF - IDF --> term frequency inverse term frequency 
+
+this food is good	  ---> food good
+this food is not good ---> food not good 
+
+tf = no of repetitions of words in sentence / no of words in a sentence
+IDF = LOGe(no of sentences / no of sentences containing the word ) 
+
+tf ---> food 	good  not           
+s1           1/2	1/2		0
+s2           1/3	1/3		1/3
+
+
+IDF = good  loge(2/2) = 0
+	    food 	loge(2/2) = 0
+	    not     log2(2/1) = 2
+
+
+		TF-IDF   ---> how much a word is important
+	good	food	not
+s1	   0		  0		 0
+s2	  0		  0		0.6666
+
+
+21DEC2026
+
+word embeddings : 
+a word embedding is a representation of a word. The embedding is used in text analysis. Typically, the representation is a real-valued vector that encodes the meaning of the word in such a way that the words that are closer in the vector space are expected to be similar in meaning. Word embeddings can be obtained using language modeling and feature learning techniques, where words or phrases from the vocabulary are mapped to vectors of real numbers.
+
+
+Bahubali  become  king  mahishmathi . --->  embeddings ( vectors ) ---> similarity 
+
+word embeddings ---> 1) OHE 
+					   2) BOW 		( count or frequency ) 
+					   3) TFIDF
+
+					   4) word2vec 
+
+
+
+word2vec is a technique for NLP published by google in 2013 . this algorithm will use neural network model to learn word association ( placement ) from the large corpus of text . one the corpus had been trained to model now it will get the capability of detecting the synonymous words . 
+---> feature representation . ( unique words ---> corpus ) --> vocabulary ( 300 billion words )
+
+			boy 		girl		king 	queen 	kingdom
+gender		-1		 1 		 -0.90	  +0.90	   0.010
+
+royal
+
+alexander
+
+Elizabeth 
+
+
+300 th billion n
+					[ king - boy + queen = girl ]
+
+
+cosine similarity ---> A and B , angle between A and B is 45 . similarly score ?
+						distance = 1 - cosine similarity
+								= 1 - cos45
+								= 1 - 0.70
+								= 0.30 
+
+cosine similarity ---> A and B , angle between A and B is 90 . similarly score ?
+						distance = 1 - cosine similarity
+								= 1 - cos90
+								= 1 - 0
+								= 1
+
+cosine similarity ---> A and B , angle between A and B is o . similarly score ?
+						distance = 1 - cosine similarity
+								= 1 - cos0
+								= 1 - 1
+								= 0
+
+
+Task: 
+take any dataset like spam ham or sentimental analysis or book reviews
+and apply the NLP process and convert the data in to embeddings .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
