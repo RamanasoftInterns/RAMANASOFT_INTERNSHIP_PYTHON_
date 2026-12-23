@@ -1,0 +1,4 @@
+1) python venv
+2) activate
+3) store your api key
+4) create the requirements.txt
